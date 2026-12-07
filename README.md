@@ -7,8 +7,8 @@
 
 A multi-tenant Progressive Web Application (PWA) built to digitize construction and industrial Safety, Health, Environment, and Quality (SHEQ) workflows, enforce role-based governance, and generate audit-ready PDF documentation in low-connectivity environments.
 
-🔗 **[Live Interactive Demo]([https://your-netlify-demo-link.netlify.app](https://musical-bombolone-69fce9.netlify.app//))** | 📄 **[Sample Generated Audit Pack](<img width="896" height="1200" alt="Inspection Report" src="https://github.com/user-attachments/assets/d77fba6e-f163-45c9-8c48-16743f5ed89d" />
-)**
+🔗https://musical-bombolone-69fce9.netlify.app//| 📄<img width="896" height="1200" alt="Inspection Report" src="https://github.com/user-attachments/assets/d77fba6e-f163-45c9-8c48-16743f5ed89d" />
+
 
 ---
 
